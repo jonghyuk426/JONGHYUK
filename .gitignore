@@ -1,0 +1,66 @@
+# ===== 사내 문서 (커밋 금지) =====
+# 사내 시스템 구조·테이블명·업무 규모가 담긴 내부 문서다.
+# 코드는 공유하더라도 이 문서들은 저장소에 올리지 않는다.
+SPEC.md
+CLAUDE.md
+backlog.json
+tracking_backlog_생성요청_프롬프트.txt
+
+# ===== 보고 자료 (커밋 금지) =====
+# 사내 보고용 산출물. 저장소가 아니라 보고 채널로 전달한다.
+보고서.md
+보고용_*.txt
+
+# ===== 운영 안내 문서 (커밋 금지) =====
+# 사내 시스템 구성과 미확정 항목이 정리되어 있어 저장소에 두지 않는다.
+README.md
+
+# ===== 화면 캡처·녹화 (커밋 금지) =====
+# 사내 화면이 그대로 찍히므로 코드보다 노출 위험이 크다.
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.mp4
+*.mov
+*.avi
+
+# ===== 시크릿 (절대 커밋 금지) =====
+.env
+.env.*
+!.env.example
+
+# ===== 운영 데이터 =====
+# 조회된 Lot/Glass/설비 실 데이터가 남으므로 절대 커밋하지 않는다
+logs/
+*.log
+*.log.*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# ===== 가상환경 =====
+.venv/
+venv/
+env/
+
+# ===== 테스트/캐시 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== 에디터/OS =====
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,39 @@
+# ===== 시크릿 (절대 커밋 금지) =====
+.env
+.env.*
+!.env.example
+
+# ===== 운영 데이터 =====
+logs/
+*.log
+*.log.*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== 가상환경 =====
+.venv/
+venv/
+env/
+
+# ===== 테스트/캐시 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== 에디터/OS =====
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
